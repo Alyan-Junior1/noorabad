@@ -1,1 +1,15 @@
-{"name":"noorabad","version":"1.0.0","private":true,"description":"Noorabad: open-world action game with online rooms. One Node service serves the game and the multiplayer server.","main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=18"},"dependencies":{"ws":"^8.18.0"}}
+{
+  "name": "noorabad",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "tar xzf game.tar.gz && node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
